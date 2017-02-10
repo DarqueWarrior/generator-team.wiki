@@ -1,6 +1,6 @@
 # February 2017
 ## 0.2.0
-Has breaking changes from previous version.  Removed the email parameter for Docker Registries and added support for Azure Container Registry.  Now you can use Docker Hub or Azure Container Registry.
+Has breaking changes from previous version.  Removed the email parameter for Docker Registries and added support for Azure Container Registry.  Now you can use [Docker Hub](https://hub.docker.com/) or [Azure Container Registry](https://azure.microsoft.com/en-us/services/container-registry/).
  
 # January 2017
 ## 0.1.3
