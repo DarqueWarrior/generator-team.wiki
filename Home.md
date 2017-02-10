@@ -1,3 +1,7 @@
+# February 2017
+## 0.2.0
+Has breaking changes from previous version.  Removed the email parameter for Docker Registries and added support for Azure Container Registry.  Now you can use Docker Hub or Azure Container Registry.
+ 
 # January 2017
 ## 0.1.3
 Improved build names from just build id to build definition name plus build id
