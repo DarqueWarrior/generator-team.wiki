@@ -1,4 +1,7 @@
 # February 2017
+## 0.2.1
+Fixed a bug in the App Service deployment after adding ACR support.
+
 ## 0.2.0
 Has breaking changes from previous version.  Removed the email parameter for Docker Registries and added support for Azure Container Registry.  Now you can use [Docker Hub](https://hub.docker.com/) or [Azure Container Registry](https://azure.microsoft.com/en-us/services/container-registry/).
  
