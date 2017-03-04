@@ -1,3 +1,15 @@
+# March 2017
+## 0.2.2
+Locked Tasks to specific version. This will prevent auto updates from breaking builds and releases.
+
+Changed release template for PaaS to include Web Performance Test.
+
+Changed release to default to latest version of build for manual releases.
+
+Changed ARM templates to add unique string after Website Name.  This will help make sure final website URL is globally unique.
+
+ASP sub generator only supports .net core 1.0 RC2. RC 3 and above switched to CSPROJ.  yo Team uses hosted agents as lowest common denominator and we will update as soon as CSPROJ is supported on hosted agents.
+
 # February 2017
 ## 0.2.1
 Fixed a bug in the App Service deployment after adding ACR support.
