@@ -1,4 +1,7 @@
 # March 2017
+## 0.2.3
+Added Full .NET Framework support but only for Azure App Service.
+
 ## 0.2.2
 Locked Tasks to specific version. This will prevent auto updates from breaking builds and releases.
 
