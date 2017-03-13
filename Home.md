@@ -1,4 +1,7 @@
 # March 2017
+## 0.2.4
+Fixed some issues with TFS after locking versions for VSTS. Some of the build templates were used for both and locking versions caused issues on TFS.
+
 ## 0.2.3
 Added Full .NET Framework support but only for Azure App Service.
 
