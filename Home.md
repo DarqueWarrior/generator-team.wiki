@@ -1,4 +1,8 @@
 # March 2017
+## 0.2.5
+Updated the Azure Resource Manager Service Endpoints to work with the Azure Portal Continuous Delivery feature.
+Fixed bug in Azure sub generator that asked for information not needed when using VSTS.
+
 ## 0.2.4
 Fixed some issues with TFS after locking versions for VSTS. Some of the build templates were used for both and locking versions caused issues on TFS.
 
