@@ -1,3 +1,25 @@
+# June 2017
+## 0.3.0
+.NET Core
+- Migrated .net core to csproj and updated all references.
+- The Hosted build pool is no longer supported for the .NET Core project. The upgrade to csproj is not supported on Hosted. Use HostedVS2017, Hosted Linux or private agent.
+- Removed Code coverage from .NET Core because solution was not cross-platform. It only worked on Windows agents. 
+
+Node.js
+- Fixed issue with Node.js code coverage.
+
+Java, Node.js & .NET Core
+- Adding support for running [Docker images in Azure App Service](https://docs.microsoft.com/en-us/azure/app-service-web/app-service-linux-using-custom-docker-image). Working with Product team to see why images initial load takes so long.
+
+Release Defs
+- Updated task versions
+- The following task were not updated due to breaking changes:
+- Azure Resource Group Deployment
+- Azure App Service Deploy
+
+General
+- Updated generator npm dependencies.
+
 # March 2017
 ## 0.2.5
 Updated the Azure Resource Manager Service Endpoints to work with the Azure Portal Continuous Delivery feature.
