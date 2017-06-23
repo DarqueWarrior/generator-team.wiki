@@ -1,4 +1,7 @@
 # June 2017
+## 0.3.1
+Fixed dependencies so users do not need Mocha installed.
+
 ## 0.3.0
 .NET Core
 - Migrated .net core to csproj and updated all references.
