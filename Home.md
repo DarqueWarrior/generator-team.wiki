@@ -1,3 +1,6 @@
+# July 2017
+Fixed spelling error
+
 # June 2017
 ## 0.3.1
 Fixed dependencies so users do not need Mocha installed.
