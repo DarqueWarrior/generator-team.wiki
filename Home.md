@@ -1,4 +1,7 @@
 # July 2017
+## 0.3.4
+Fixed bug in Java Docker Build
+
 ## 0.3.3
 Fixed spelling error
 
