@@ -1,4 +1,8 @@
 # July 2017
+## 0.3.5
+Merge [Pull Request](https://github.com/DarqueWarrior/generator-team/pull/7) from [Daniel Meixner](https://github.com/DanielMeixner) which included the following:
+- Install specific version of .NET Core for ASP.NET Core 
+
 ## 0.3.4
 Fixed bug in Java Docker Build
 
