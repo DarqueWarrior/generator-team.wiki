@@ -1,3 +1,7 @@
+# September
+## 0.3.6
+Now supports [Azure Container Services](https://docs.microsoft.com/en-us/azure/container-instances/).  You can read how to find the public IP in my blog post [Yo Team, meet Azure Container Instances](http://www.donovanbrown.com/post/Yo-Team-meet-Azure-Container-Instances). 
+
 # July 2017
 ## 0.3.5
 Merge [Pull Request](https://github.com/DarqueWarrior/generator-team/pull/7) from [Daniel Meixner](https://github.com/DanielMeixner) which included the following:
