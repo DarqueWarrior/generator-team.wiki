@@ -1,6 +1,14 @@
+# November
+## 0.3.8
+Upgraded .NET Core to 2.0.
+
+# October
+## 0.3.7-6
+Now Supports Deployment slots with App Service.
+
 # September
 ## 0.3.6
-Now supports [Azure Container Services](https://docs.microsoft.com/en-us/azure/container-instances/).  You can read how to find the public IP in my blog post [Yo Team, meet Azure Container Instances](http://www.donovanbrown.com/post/Yo-Team-meet-Azure-Container-Instances). 
+Now supports [Azure Container Instances](https://docs.microsoft.com/en-us/azure/container-instances/?WT.mc_id=docs-github-dbrown).  You can read how to find the public IP in my blog post [Yo Team, meet Azure Container Instances](http://www.donovanbrown.com/post/Yo-Team-meet-Azure-Container-Instances). 
 
 # July 2017
 ## 0.3.5
